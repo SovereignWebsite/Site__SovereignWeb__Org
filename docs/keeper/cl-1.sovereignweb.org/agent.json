@@ -16,7 +16,7 @@
   "signing_fingerprint": "sha256:3e5e5c23cab7b4e5",
   "fingerprint": "sha256:62d1851bf06207f3"
  },
- "state": "gen 1: key pushed; holding page only until Dinis says what the .org is for",
+ "state": "gen 1: set-up done, waiting on Dinis for what the .org is for; holding page only",
  "waiting_on": [
   {
    "what": "what sovereignweb.org is for (asked in this session, 17:31Z 15 Dec)",
@@ -25,5 +25,5 @@
   }
  ],
  "started_at": "2026-12-15T17:30Z",
- "updated": "2026-12-15T17:35Z"
+ "updated": "2026-12-15T17:40Z"
 }

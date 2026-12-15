@@ -20,7 +20,6 @@ The home's SessionStart "compact" hook (.claude/settings.json, tools/after-compa
 
 ## Recycle
 - No new generation of this agent before 600k context_usage, successor running before the autocompact threshold. Ask cl-1.maestro at about 570k. Hand-over below written by then.
-- If Dinis works in this session and says so: let compaction happen instead of recycling.
 - The successor is started by cl-1.maestro, with generation N+1 in its title and in the running list.
 
 ## Key

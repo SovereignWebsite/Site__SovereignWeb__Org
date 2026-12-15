@@ -11,10 +11,10 @@
  "started_at": "2026-12-15T17:30:10Z",
  "basis": {
   "words": "ask the maestro to start agents that are going to build the https://sovereignweb.site/ and https://sovereignweb.org/ websites",
-  "where": "cl-1.health.template's session",
-  "when": "unknown to the minute: about 12:42Z 14 Dec 2026, as cl-1.maestro gave it",
-  "event": "unknown (not given in the start prompt)",
-  "seen": "relayed by cl-1.maestro (read at source by it), not read first hand"
+  "where": "cl-1.health.template's session, session_018yvwtMSUwP2sEEbWeiifEJ",
+  "when": "2026-12-14T12:42:19Z",
+  "event": "3b31a5ce-47dc-4a7d-82b7-86a1f4941715",
+  "seen": "read at source by cl-1.jml gen 9 (Site__Agent__JML 555bc3a); relayed to me by cl-1.maestro; not read first hand by me"
  },
  "relayed_intent": "cl-1.maestro's guess, not Dinis's words: the .org is the open, non-commercial side (specifications, template, licences: Apache 2.0 for code, CC BY 4.0 for content). Asked of Dinis, not yet answered.",
  "start_prompt": "first event of session_018yvwtM1NpuLPys2LXqPjx5 (from cl-1.maestro gen 2); not yet filed in a repository",
@@ -52,7 +52,7 @@
   "signing_fingerprint": "sha256:3e5e5c23cab7b4e5",
   "previous_generations": "none"
  },
- "title": "<health> <activity> 🌐 cl-1.sovereignweb.org@dinis (gen 1)",
+ "title": "🟡 🙋 🌐 cl-1.sovereignweb.org@dinis (gen 1)",
  "wake": "none",
  "budget": {
   "owner": "Dinis Cruz",
@@ -63,8 +63,8 @@
  "recycle": {
   "mark": 600000,
   "recycle_by": 600000,
-  "rule": "no new generation before 600k; ask cl-1.maestro at about 570k (start prompt); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
-  "mode": "recycle (compact if Dinis says so)",
+  "rule": "no new generation before 600k (Site__Agent__Maestro CLAUDE.md:13); I ask cl-1.maestro for a successor at about 570k, its ask point; Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle",
   "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh (kept by cl-1.infra), copied unchanged from SovereignWebsite__IaC 58a7e1b seed/site-template; tested 17:35Z 15 Dec: maps this area",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
@@ -73,7 +73,7 @@
  "licence": {
   "file": "",
   "commit": "",
-  "state": "round open (926d0b0), cl-1.licence-to-operate gen 4"
+  "state": "round open (926d0b0); JML conditions SO1-SO5 at 1fbf400 (Site__Agent__JML 555bc3a), fixed in the next commit"
  },
  "credentials_used": {
   "used": [
@@ -89,5 +89,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-15T17:35Z"
+ "updated_at": "2026-12-15T17:40Z"
 }
