@@ -1,0 +1,93 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-1.sovereignweb.org@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM1NpuLPys2LXqPjx5",
+ "generation": 1,
+ "account": "cl-1 (account A)",
+ "parent": {
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"
+ },
+ "started_at": "2026-12-15T17:30:10Z",
+ "basis": {
+  "words": "ask the maestro to start agents that are going to build the https://sovereignweb.site/ and https://sovereignweb.org/ websites",
+  "where": "cl-1.health.template's session",
+  "when": "unknown to the minute: about 12:42Z 14 Dec 2026, as cl-1.maestro gave it",
+  "event": "unknown (not given in the start prompt)",
+  "seen": "relayed by cl-1.maestro (read at source by it), not read first hand"
+ },
+ "relayed_intent": "cl-1.maestro's guess, not Dinis's words: the .org is the open, non-commercial side (specifications, template, licences: Apache 2.0 for code, CC BY 4.0 for content). Asked of Dinis, not yet answered.",
+ "start_prompt": "first event of session_018yvwtM1NpuLPys2LXqPjx5 (from cl-1.maestro gen 2); not yet filed in a repository",
+ "lane": "keep the sovereignweb.org site, static files in site/ of SovereignWebsite/Site__SovereignWeb__Org, dev only",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file: Do, Never, Wrong session, Licences, Decisions first",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__SovereignWeb__Org (interim, per the start prompt; the type home is asked of cl-1.maestro)",
+  "branch": "dev",
+  "area": "docs/keeper/cl-1.sovereignweb.org/",
+  "access": "push",
+  "push_works": "926d0b0"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__SovereignWeb__Org",
+   "branch": "dev",
+   "role": "the site itself",
+   "access": "push",
+   "push_needed": true,
+   "checked": "8fef056"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "branch": "dev",
+   "role": "joiner templates (read only)",
+   "access": "read",
+   "push_needed": false,
+   "checked": "default branch, shallow clone 15 Dec 17:31Z"
+  }
+ ],
+ "key": {
+  "file": "site/keys/cl-1.sovereignweb.org.json",
+  "commit": "926d0b0",
+  "signing_fingerprint": "sha256:3e5e5c23cab7b4e5",
+  "previous_generations": "none"
+ },
+ "title": "<health> <activity> 🌐 cl-1.sovereignweb.org@dinis (gen 1)",
+ "wake": "none",
+ "budget": {
+  "owner": "Dinis Cruz",
+  "paid_tools": "none",
+  "quote_rule": "quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new session or outreach",
+  "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
+ },
+ "recycle": {
+  "mark": 570000,
+  "recycle_by": 600000,
+  "rule": "no new generation before 600k; ask cl-1.maestro at about 570k (start prompt); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
+  "mode": "recycle (compact if Dinis says so)",
+  "compact_hook": "tools/after-compact.sh is in this repository; no .claude/settings.json SessionStart hook yet (to ask cl-1.maestro)",
+  "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
+  "handover_file": "restart.md",
+  "successor_started_by": "cl-1.maestro@dinis"
+ },
+ "licence": {
+  "file": "",
+  "commit": "",
+  "state": "round open (926d0b0), cl-1.licence-to-operate gen 4"
+ },
+ "credentials_used": {
+  "used": [
+   "GitHub through the session's git and gh"
+  ],
+  "present_not_used": [
+   "Google Drive connector",
+   "Claude Docs connector",
+   "api.mistral.ai (proxy credential)",
+   "dev.send.sgraph.ai (proxy credential)"
+  ],
+  "rule": "by name only; never printed or in Git; any use needs Dinis's yes in this session on the exact call (R16)"
+ },
+ "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
+ "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
+ "updated_at": "2026-12-15T17:32Z"
+}
