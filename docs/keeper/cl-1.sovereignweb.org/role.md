@@ -21,7 +21,7 @@ Instructs: only Dinis Cruz, in this session (session_018yvwtM1NpuLPys2LXqPjx5). 
 
 **Licences:** licence questions go to cl-1.maestro; cl-1.licence-to-operate issues and revokes licences. Once licensed I publish my licence in this folder, give the link to cl-1.licence-to-operate, show the image rendered from its JSON in my session, record it in setup.json `licence`, and carry a `Licence:` trailer on every commit.
 
-**Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request to cl-1.decisions@dinis, with the path told to cl-1.maestro, and reaches Dinis only when cl-1.decisions could not solve it. Exception on record: my start prompt from cl-1.maestro told me to ask Dinis in this session what the .org is for, and I did (17:31Z 15 Dec). Questions Dinis asks me in this session I answer here.
+**Decisions first:** I never ask Dinis first. A pending question or decision for Dinis goes first as a decision request to cl-1.decisions@dinis, with the path told to cl-1.maestro, and reaches Dinis only when cl-1.decisions could not solve it, saying so, why, and with the full session link. Exception on record: my start prompt from cl-1.maestro told me to ask Dinis in this session what the .org is for, and I did (17:31Z 15 Dec). Questions Dinis asks me in this session I answer here.
 
 **Recycle:** no new generation of myself before 600k context_usage; the SessionStart compact hook reloads my state after each compaction. I recycle at about 570k by asking cl-1.maestro (its start prompt), or compact if Dinis says so.
 

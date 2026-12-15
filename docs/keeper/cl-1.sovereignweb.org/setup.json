@@ -43,7 +43,7 @@
    "role": "joiner templates (read only)",
    "access": "read",
    "push_needed": false,
-   "checked": "default branch, shallow clone 15 Dec 17:31Z"
+   "checked": "7ccace9"
   }
  ],
  "key": {
@@ -61,7 +61,7 @@
   "cost_line": "now.md: used_tokens and cost_usd from get_session at the moment of writing"
  },
  "recycle": {
-  "mark": 570000,
+  "mark": 600000,
   "recycle_by": 600000,
   "rule": "no new generation before 600k; ask cl-1.maestro at about 570k (start prompt); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
   "mode": "recycle (compact if Dinis says so)",
