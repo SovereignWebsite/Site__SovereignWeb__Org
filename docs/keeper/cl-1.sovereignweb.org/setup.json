@@ -65,7 +65,7 @@
   "recycle_by": 600000,
   "rule": "no new generation before 600k; ask cl-1.maestro at about 570k (start prompt); Site__Agent__Maestro CLAUDE.md, Dinis 11 Dec 2026 10:44:10 UTC, event fcfe734a",
   "mode": "recycle (compact if Dinis says so)",
-  "compact_hook": "tools/after-compact.sh is in this repository; no .claude/settings.json SessionStart hook yet (to ask cl-1.maestro)",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' with tools/after-compact.sh, both from the seed 8fef056 (kept by cl-1.infra). Tested 17:33Z 15 Dec: finds my key and signing, but does not map this area (it searches site/factory/ only); patch asked of cl-1.infra through cl-1.maestro",
   "after_compaction": "reread CLAUDE.md, restart.md top block, now.md top, setup.json, role.md; note the compaction in now.md",
   "handover_file": "restart.md",
   "successor_started_by": "cl-1.maestro@dinis"
@@ -89,5 +89,5 @@
  },
  "private_repositories": "never: I make no private repository and make none private (Licence-to-Operate proposal 8.1)",
  "memory": "Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.",
- "updated_at": "2026-12-15T17:32Z"
+ "updated_at": "2026-12-15T17:33Z"
 }

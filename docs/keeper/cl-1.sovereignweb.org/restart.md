@@ -6,8 +6,9 @@ The "## Key" and "## Recycle" sections are the fixed rules: the licence hashes o
 
 ## Open now (keep this block current)
 - What the .org is for: asked of Dinis, 17:31Z 15 Dec. Holding page only until then.
-- Home repository: asked of cl-1.maestro; interim home is this folder.
-- Licence round open (cl-1.licence-to-operate gen 4); JML review asked of cl-1.jml gen 9.
+- Home: this interim folder, accepted by cl-1.maestro for the licence round; a role home may follow if Dinis names one.
+- Compact hook does not map this area yet (cl-1.infra); after a compaction, read the files below by hand.
+- Licence round open (cl-1.licence-to-operate gen 4); JML review by cl-1.jml gen 10 (session from cl-1.maestro).
 - DNS (Route 53 zone for sovereignweb.org): see now.md, not mine.
 
 ## After every compaction

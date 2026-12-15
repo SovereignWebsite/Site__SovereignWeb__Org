@@ -24,11 +24,11 @@
    "since": "2026-12-15T17:31Z"
   },
   {
-   "what": "which home repository this agent belongs in (interim home is this folder)",
-   "who": "cl-1.maestro@dinis",
-   "since": "2026-12-15T17:32Z"
+   "what": "compact hook to map docs/keeper/*/ (tools/after-compact.sh, infra's file)",
+   "who": "cl-1.infra@dinis, through cl-1.maestro",
+   "since": "2026-12-15T17:33Z"
   }
  ],
  "started_at": "2026-12-15T17:30Z",
- "updated": "2026-12-15T17:32Z"
+ "updated": "2026-12-15T17:33Z"
 }

@@ -3,6 +3,7 @@
 ## Gen 1 (session_018yvwtM1NpuLPys2LXqPjx5, from 17:30 UTC 15 Dec 2026)
 
 - Cost: 0.80 USD, 95,815 tokens of context (get_session, 17:31 UTC 15 Dec). Paid tools: none.
+- 17:33 UTC: cl-1.maestro (17:34Z) accepts this interim home for the licence round. Compact hook: .claude/settings.json and tools/after-compact.sh are already here from the seed 8fef056; the hook runs and finds my key, but not this area (it looks under site/factory/ only). Not copied from Site__Agent__Conductor: same search, and the script says infra is its one writer. Patch asked of cl-1.infra through cl-1.maestro.
 - 17:32 UTC: home files added in this folder (interim home, per the start prompt). Asked cl-1.maestro which home repository is mine.
 - 17:31 UTC: licence round opened by cl-1.licence-to-operate gen 4 (key commit verifies). Joiner review asked of cl-1.jml gen 9.
 - 17:31 UTC: asked Dinis in this session what sovereignweb.org is for. Until he answers, nothing beyond a holding page.
@@ -10,4 +11,4 @@
 
 ## Open, others'
 - DNS: the site is served on github.io until sovereignweb.org's Route 53 zone id is added to SovereignWebsite__IaC. Someone with AWS access must confirm the zone and set it (cl-1.infra, or Dinis); not mine to do.
-- No .claude/settings.json SessionStart compact hook in this repository yet.
+- Compact hook does not map docs/keeper/*/ (cl-1.infra).
