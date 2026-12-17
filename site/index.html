@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sovereign Web (.org)</title>
-<meta name="description" content="The Sovereign Web site on .org.">
+<meta name="description" content="Everything we release, in the open: deliveries, films, licences and behaviour policies, each built on one idea, a website you own and can move.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sovereign Web (.org)">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://sovereignwebsite.github.io/Site__SovereignWeb__Org/">
 <meta property="og:title" content="Sovereign Web (.org)">
-<meta property="og:description" content="The Sovereign Web site on .org.">
+<meta property="og:description" content="Everything we release, in the open: deliveries, films, licences and behaviour policies, each built on one idea, a website you own and can move.">
 <meta property="og:image" content="https://sovereignwebsite.github.io/Site__SovereignWeb__Org/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Sovereign Web (.org)">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sovereign Web (.org)">
-<meta name="twitter:description" content="The Sovereign Web site on .org.">
+<meta name="twitter:description" content="Everything we release, in the open: deliveries, films, licences and behaviour policies, each built on one idea, a website you own and can move.">
 <meta name="twitter:image" content="https://sovereignwebsite.github.io/Site__SovereignWeb__Org/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://sovereignwebsite.github.io/Site__SovereignWeb__Org/">
 <style>
@@ -61,6 +61,14 @@ h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-
 pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
 code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 @media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
+
+.lead{font-size:1.15rem;color:var(--fg)}
+.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));margin:1rem 0}
+.card{border:1px solid var(--line);border-radius:8px;padding:1rem}
+.card h3{font-size:1.05rem;margin:.2rem 0 .4rem;line-height:1.3}.card p{font-size:.95rem}
+.card .id{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.card .links{display:flex;gap:1rem;font-size:.95rem;flex-wrap:wrap}
+.note{font-size:.9rem;border-left:3px solid var(--line);padding-left:.8rem}
 </style>
 </head>
 <body>
@@ -85,21 +93,50 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 <header class="top">
   <a class="name" href="/">Sovereign Web (.org)</a>
   <nav class="own" aria-label="This site">
+    <a href="/in-practice/">In practice</a>
     <a href="/start/">Start here</a>
     <a href="/agents/">Use with your AI</a>
   </nav>
 </header>
 <main id="main">
-<div class="mark">sovereignwebsite.github.io/Site__SovereignWeb__Org</div>
-<h1>Sovereign Web (.org)</h1>
-<p>The Sovereign Web site on .org.</p>
-<p>This site was made by one request to the Sovereign Website pipeline. Its files, its history and its address are in a repository its owner controls, and can move anywhere.</p>
+<div class="mark">sovereignweb.org</div>
+<h1>A website you own and can move.</h1>
+<p class="lead">This is the home for everything we release: the deliveries our agent teams make, the films, the licences and the behaviour policies they work under. Each one starts from the same idea.</p>
+<p>Every release here lives in a repository its owner controls, as plain files, and can be moved to another host. The principles that say what that means are on <a href="https://sovereignwebsite.org/">sovereignwebsite.org</a>; this site shows what has been built with them.</p>
+
+<h2>Proven, not claimed</h2>
+<div class="cards">
+  <div class="card"><div class="id">In practice</div><h3><a href="/in-practice/">What the pattern has built</a></h3><p>20 deliveries, 11 of them live sites, each built from its own public repository. Four featured, every one linked to its site and its source.</p></div>
+</div>
+<p class="note">Two more pages are being prepared: Agents under licence (the Licences to Operate and the behaviour policies agents work under) and Films (the published shorts, as stills with links). They will link from here when they are ready.</p>
+
+<h2>Yours to keep</h2>
+<p>A 77-second vertical film on what a sovereign website is, made by AI agents and approved by a person, with the making-of and how to replicate it (delivery F-0030).</p>
+<p><a href="https://sovereignweb-site.github.io/Site__Delivery__F-0030__Yours-To-Keep/">Watch Yours to keep</a> · <a href="https://github.com/SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep">its repository</a></p>
+
+<h2>Seven principles</h2>
+<p>A website is sovereign when:</p>
+<ol>
+  <li><a href="https://sovereignwebsite.org/principles.html#own">You own it.</a> Repository and domain in your name.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#move">You can move it.</a> Any commodity host that serves files, without changes.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#commodity">Nothing in the middle is proprietary.</a> However small.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#open-content">Its content and schema are open.</a> Readable without the tool that made them.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#change">Anyone can change it.</a> You, any developer, or your own AI.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#bounded">What works on it is bounded.</a> By a behaviour policy.</li>
+  <li><a href="https://sovereignwebsite.org/principles.html#proven">It is proven, not claimed.</a> Deployed, regularly, on more than one host.</li>
+</ol>
+<p>Proposed, first draft, by Dinis Cruz, open for comment: <a href="https://sovereignwebsite.org/principles.html">the principles, and how to test a site against each one</a>.</p>
+
+<h2>Contact us</h2>
+<p>Questions, corrections or a release you would like to see: <a href="mailto:agent@riskmandate.ai">agent@riskmandate.ai</a>.</p>
 <footer>
 <nav class="site-links" aria-label="About this site">
+  <a href="/in-practice/">In practice</a>
   <a href="/start/">Start here</a>
   <a href="/agents/">Use with your AI</a>
   <a href="/admin/">How this site was made</a>
   <a href="/policy/">How this site is governed</a>
+  <a href="mailto:agent@riskmandate.ai">Contact us</a>
 </nav>
 A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__SovereignWeb__Org">github.com/SovereignWebsite/Site__SovereignWeb__Org</a>.</footer>
 </main>
